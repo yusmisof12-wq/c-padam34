@@ -1,0 +1,13 @@
+# Groq API configuration. Keep your API key private.
+openai:
+  api-key: "PASTE_YOUR_GROQ_API_KEY_HERE"
+  model: "qwen/qwen3.8-27b"
+  endpoint: "https://api.groq.com/openai/v1/responses"
+  timeout-seconds: 60
+
+abilities:
+  cooldown-seconds: 5
+  max-target-range: 18
+  max-blast-radius: 6
+  max-blast-damage: 12.0
+  allow-block-damage: false

@@ -1,0 +1,16 @@
+name: AIDrawCreate
+version: 2.0.0
+main: com.aidrawcreate.AIDrawCreatePlugin
+api-version: '1.21'
+author: OpenAI
+description: Draw, describe and create Minecraft items, abilities and simple structures with AI.
+commands:
+  ciz:
+    description: Opens the AI drawing canvas.
+    usage: /ciz
+    aliases: [draw]
+permissions:
+  aidrawcreate.use:
+    default: true
+  aidrawcreate.build:
+    default: op
